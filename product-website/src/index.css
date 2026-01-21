@@ -1,0 +1,225 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0b1220, #0e1a2f);
+  color: white;
+}
+
+
+
+/* ===============================
+   Login Page – Glass + Icons UI
+   =============================== */
+.center {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 360px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+.logo {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.sub {
+  font-size: 14px;
+  opacity: 0.7;
+  margin-bottom: 20px;
+}
+
+.inputBox {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  margin-bottom: 15px;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.inputBox span {
+  margin-right: 10px;
+  opacity: 0.8;
+}
+
+.inputBox input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: #facc15;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #eab308;
+}
+
+.error {
+  color: #f87171;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+
+
+/* ===============================
+   Navbar Styles
+   =============================== */
+
+.nav {
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.pending {
+  background: #facc15;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+
+
+/* ===============================
+   usertable Styles
+   =============================== */
+
+.tableBox {
+  padding: 30px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.approve {
+  background: #22c55e;
+  border: none;
+  padding: 5px 10px;
+  margin-right: 5px;
+  border-radius: 4px;
+}
+
+.reject {
+  background: #ef4444;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+
+/* ===============================
+  logout button
+   =============================== */
+
+.logout {
+  background: transparent;
+  border: 1px solid #facc15;
+  color: #facc15;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.logout:hover {
+  background: #facc15;
+  color: black;
+}
+
+
+/* ===============================
+   Status Styles (Approve / Reject)
+   =============================== */
+
+.status {
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.status.approved {
+  color: #22c55e;
+}
+
+.status.rejected {
+  color: #ef4444;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+
+/* ===============================
+   Pagination Styles
+   =============================== */
+
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.pagination button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  background: #facc15;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-weight: bold;
+}
